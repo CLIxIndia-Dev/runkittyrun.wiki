@@ -1,10 +1,10 @@
 # Run Kitty Run 
-### Physics Velocity Game Instructions (v. 5.0)
-
 ## Game Overview
 In Run Kitty Run, you (the player) are training a cat to be the best mouse catcher. The cat catches the mouse by crossing the finish line at the same time as the mouse (crossing earlier than the mouse does not count as success.) 
 
 The screen shows two tracks, one for the mouse (upper track) and another for the cat (lower track). Both cat & mouse move left to right across the screen toward a finish line along a track with a fixed length (60 meters). On each level, the mouse’s speed is fixed (within a set of possible speeds). 
+
+![Run kitty run screenshot showing the cat and mouse tracks](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/runkittyrun/imgs/rkr-splash.png)
 
 The player controls the cat. On all but the final level, the cat has a delay which means the cat leaves the finish line after the mouse’s head start. As such, the cat must travel faster than the mouse in order to “catch it” at the finish line. The player’s goal is to manipulate the speed of the cat so that it reaches the finish line at the same time as the mouse and “catches it.” 
 
@@ -45,4 +45,7 @@ Problems are arranged across seven the levels.
 The player must get the problem correct on the first try in order to get a star. The player then gets another problem of the same type (in the same level). Once a player gets three stars in a given level (three correct answers on the first try), s/he advances to the next level.
 
 Once the player has completed all levels, the game is over.
+
+## Logging
+Detailed information about logging can be found on [the logging wiki page](https://github.com/CLIxIndia-Dev/runkittyrun/wiki/Run-Kitty-Run-Logging).
 
