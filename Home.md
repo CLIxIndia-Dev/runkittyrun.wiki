@@ -11,7 +11,7 @@ The player controls the cat. On all but the final level, the cat has a delay whi
 Depending on the level, the player can control the cat by manipulating either a (a) Speed Control or a (b) Delay Control. 
 
 * The Speed Control is adjusted by clicking the up and down triangles which change speed indicator and numeric value accordingly. Players cannot type a speed in the box which can only be controlled by the arrows. 
-* The Delay Control is adjusted by clicking the plus and minus boxes which change the delay indicator. Players cannot type a delay into the box which can only be controlled by the +/1 controllers.
+* The Delay Control is adjusted by clicking the plus and minus boxes which change the delay indicator. Players cannot type a delay into the box which can only be controlled by the +/- 1 controllers.
 
 Once Player 1 has selected the speed or delay, s/he can lock their decision by clicking ‘Continue.’
 
