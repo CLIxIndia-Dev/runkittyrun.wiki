@@ -10,13 +10,16 @@ The player controls the cat. On all but the final level, the cat has a delay whi
 
 Depending on the level, the player can control the cat by manipulating either a (a) Speed Control or a (b) Delay Control. 
 
-The Speed Control is adjusted by clicking the up and down triangles which change speed indicator and numeric value accordingly. Players cannot type a speed in the box which can only be controlled by the arrows. 
-
-The Delay Control is adjusted by clicking the plus and minus boxes which change the delay indicator. Players cannot type a delay into the box which can only be controlled by the +/1 controllers.
+* The Speed Control is adjusted by clicking the up and down triangles which change speed indicator and numeric value accordingly. Players cannot type a speed in the box which can only be controlled by the arrows. 
+* The Delay Control is adjusted by clicking the plus and minus boxes which change the delay indicator. Players cannot type a delay into the box which can only be controlled by the +/1 controllers.
 
 Once Player 1 has selected the speed or delay, s/he can lock their decision by clicking ‘Continue.’
 
+![Continue button is highlighted in the run kitty run UI](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/runkittyrun/imgs/player-1-continue.png)
+
 Since multiple students are likely to be sharing a single computer, the additional feature of “betting” was included in the game. After Player 1 adjusts settings to catch the mouse, but before the race is run, the Player 2 can make a prediction of whether the cat will catch the mouse (tie), or reach the finish line early (before the mouse) or late (after the mouse). The purpose of betting is to (a) engage other students who are not directed controlling the cat, and (b) encourage conversation between students. Correct bets earn Player 2 +1 additional points. Incorrect bets have no effect on Player 2’s score.
+
+![Player 2 betting buttons appear after player 1 sets a speed or delay](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/runkittyrun/imgs/player-2-bet.png)
 
 If a cat catches a mouse, Player 1 earns +1 star (indicated in the score box in the upper right corner of the screen.) When Player 1 gets 3 stars, the game advances to the next level.
 
@@ -38,6 +41,9 @@ Once the race is run, the players get feedback on what happened.
 * Player 1 also receives verbal feedback across the bottom of the screen, indicating whether the cat was early / on time / late.
 * Player 2 also receives verbal feedback across the bottom of the screen, indicating whether their bet was correct.  
 * The Bet does not have any impact on whether the player advances to the next question/level. 
+
+![Both users receive feedback after the race is done](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/runkittyrun/imgs/race-done.png)
+
 
 ## Win State
 Problems are arranged across seven the levels. 
