@@ -21,7 +21,7 @@ Since multiple students are likely to be sharing a single computer, the addition
 
 ![Player 2 betting buttons appear after player 1 sets a speed or delay](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/runkittyrun/imgs/player-2-bet.png)
 
-If a cat catches a mouse, Player 1 earns +1 star (indicated in the score box in the upper right corner of the screen.) When Player 1 gets 3 stars, the game advances to the next level.
+If a cat catches a mouse, Player 1 earns +1 star (indicated in the score box in the upper left corner of the screen.) When Player 1 gets 3 stars, the game advances to the next level.
 
 The ultimate learning goal is for players to manipulate these controls and then develop an intuition between the graphs/representations and seeing the animations linked to these graphs. 
 
